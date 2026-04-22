@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-inverse-surface: #f9f9ff;
+  --color-secondary-fixed-dim: #5fedb0;
+  --color-error-dim: #c94947;
+  --color-on-surface: #e2e5f0;
+  --color-on-secondary: #004a31;
+  --color-inverse-primary: #005bc4;
+  --color-surface: #0c0e12;
+  --color-on-secondary-container: #14ba82;
+  --color-primary: #699cff;
+  --color-secondary-container: #002c1c;
+  --color-inverse-on-surface: #53555a;
+  --color-primary-dim: #699cff;
+  --color-tertiary-fixed: #c4acff;
+  --color-primary-fixed-dim: #8fb3ff;
+  --color-on-background: #e2e5f0;
+  --color-surface-container-high: #1c2026;
+  --color-on-primary-fixed: #002659;
+  --color-error-container: #8a1a1e;
+  --color-background: #0c0e12;
+  --color-surface-container-lowest: #000000;
+  --color-on-error: #490006;
+  --color-surface-variant: #22262e;
+  --color-tertiary-dim: #8455ef;
+  --color-secondary: #4edea3;
+  --color-on-tertiary: #4e03b8;
+  --color-on-secondary-fixed-variant: #006947;
+  --color-on-tertiary-fixed: #290068;
+  --color-surface-container-highest: #22262e;
+  --color-on-tertiary-fixed-variant: #4d00b7;
+  --color-on-error-container: #ff9993;
+  --color-surface-dim: #0c0e12;
+  --color-primary-container: #4388fd;
+  --color-outline-variant: #444850;
+  --color-tertiary-fixed-dim: #b89bff;
+  --color-surface-container-low: #111318;
+  --color-on-secondary-fixed: #004930;
+  --color-tertiary-container: #c4acff;
+  --color-on-surface-variant: #a8abb5;
+  --color-on-primary-fixed-variant: #004292;
+  --color-on-primary: #001e4a;
+  --color-surface-tint: #699cff;
+  --color-secondary-dim: #3cd096;
+  --color-surface-bright: #282c35;
+  --color-on-tertiary-container: #4300a1;
+  --color-tertiary: #d0bcff;
+  --color-error: #ff716c;
+  --color-primary-fixed: #a5c1ff;
+  --color-secondary-fixed: #6ffbbe;
+  --color-surface-container: #171a1f;
+  --color-outline: #72757f;
+  --color-on-primary-container: #000311;
+
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+h1, h2, h3, h4, h5, h6, .font-headline {
+  font-family: var(--font-headline);
+}
